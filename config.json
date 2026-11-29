@@ -625,7 +625,7 @@
             "mode": "tls-rf",
             "wait_for_ack": false,
             "oob": false,
-            "host": "172.67.72.106"
+            "host": "172.67.72.107"
         },
         "*": {
             "tls13_only": false,
@@ -634,38 +634,76 @@
             "oob": false
         },
         "facebook.com;www.facebook.com;l.facebook.com;m.facebook.com": {
+            "tls13_only": false,
             "mode": "tls-rf",
+            "num_records": 1,
+            "num_segs": 3,
+            "wait_for_ack": false,
+            "oob": false,
             "host": "57.144.220.1"
         },
         "instagram.com;www.instagram.com": {
+            "tls13_only": false,
             "mode": "tls-rf",
+            "wait_for_ack": false,
+            "oob": false,
             "host": "57.144.220.34"
         },
         "*cdninstagram.com": {
+            "tls13_only": false,
             "mode": "tls-rf",
-            "host": "57.144.62.192",
             "num_records": 1,
-            "num_ses": 3
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.62.192"
         },
         "*fbcdn.net": {
+            "tls13_only": true,
             "mode": "tls-rf",
-            "host": "57.144.62.128",
             "num_records": 1,
-            "num_ses": 3
-        },
-        "mobile.facebook.com;accountscenter.facebook.com;*meta.com": {
-            "mode": "tls-rf",
-            "host": "57.144.220.141"
+            "num_segs": 3,
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.62.128"
         },
         "kaios-d.facebook.com": {
+            "tls13_only": false,
             "mode": "tls-rf",
-            "host": "57.144.220.130",
             "num_records": 1,
-            "num_ses": 3
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.238.130"
         },
         "dns.google": {
             "mode": "tls-rf",
             "host": "216.239.34.34"
+        },
+        "*muse.ai": {
+            "tls13_only": false,
+            "mode": "tls-rf",
+            "num_records": 1,
+            "num_segs": 3,
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.62.141"
+        },
+        "(mobile|accountcenter|graph).facebook.com;*meta.com": {
+            "tls13_only": false,
+            "mode": "tls-rf",
+            "num_records": 1,
+            "num_segs": 3,
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.62.141"
+        },
+        "z-m-gateway.facebook.com": {
+            "tls13_only": false,
+            "mode": "tls-rf",
+            "num_records": 1,
+            "num_segs": 3,
+            "wait_for_ack": false,
+            "oob": false,
+            "host": "57.144.62.3"
         }
     }
 }
